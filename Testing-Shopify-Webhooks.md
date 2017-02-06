@@ -22,6 +22,6 @@ http://localhost:4040/
 
 In your settings, make sure to set the variable:
 
-SHOPIFY_APP_API_SECRET = '<secret key goes here>'
+SHOPIFY_APP_API_SECRET = '\<secret key goes here\>'
 
 This can be found on the shopify webhooks page
