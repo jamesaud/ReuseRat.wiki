@@ -15,3 +15,7 @@ Check the url in your browser to verify it works.
 Add to shopify webhooks from the 1st step, but add the proper url routing:
 
 http://2ebc754c.ngrok.io/shopify/webhook
+
+Use the ngrok GUI at:
+
+http://localhost:4040/
