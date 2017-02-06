@@ -25,3 +25,5 @@ In your settings, make sure to set the variable:
 SHOPIFY_APP_API_SECRET = '\<secret key goes here\>'
 
 This can be found on the shopify webhooks page
+
+Now send the shopify test webhook. In your terminal, you should be getting the requests properly with django!
