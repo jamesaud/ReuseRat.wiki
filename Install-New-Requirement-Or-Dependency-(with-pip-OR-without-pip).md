@@ -22,3 +22,5 @@ And start your server with:
 Protip: Install directly to the container first before adding it to Dockerfile-dev.
 
 >docker-compose -f dev.yml run django apt-get install package_name
+
+Make sure to add to the production dockerfile if it is necessary!
