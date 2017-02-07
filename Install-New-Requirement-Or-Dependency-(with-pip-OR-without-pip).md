@@ -1,13 +1,13 @@
 There are two options to adding requirements to the project.
 
-1. If it is a pip package, add the package to requirements (requirements/whatever.txt)
+### If it is a pip package, add the package to requirements (requirements/whatever.txt)
 
 Protip: install directly to your docker container before adding to requirements.txt:
 
 > docker-compose -f dev.yml run django pip install package_name
 
 
-2. If it is a different linux package, add it to "compose/django/Dockerfile-dev". Then, rebuild with 
+### If it is a different linux package, add it to "compose/django/Dockerfile-dev". Then, rebuild with 
 
 >docker-compose -f dev.yml build 
 
