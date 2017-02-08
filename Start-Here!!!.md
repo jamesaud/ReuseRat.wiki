@@ -51,9 +51,9 @@ So how do you make a docker image? That's where we use something called a "Docke
 
 Clone and enter the django project
 
->git clone https://github.com/jamesaud/se1-group4/
+>git clone https://github.com/jamesaud/ReuseRat/
 
->cd se1-group4/jmatcher
+>cd ReuseRat
 
 
 #### 3. Building the Images
@@ -114,7 +114,7 @@ With Docker, we do:
 
 **Django Interactive Shell**
 
-Make sure you explicitly import to run any code (eg. 'from jmatcher.myapp.models import Job')
+Make sure you explicitly import to run any code (eg. 'from reuserat.users.models import User')
 
 >docker-compose -f dev.yml run django python manage.py shell
 
@@ -130,7 +130,7 @@ You should see an output of all your running containers.
 
 **Mailhog Container**
 
-The last column of the output you should see is 'name'. jmatcher_django_1 & jmatcher_postgres_1 make sense. What's this 'jmatcher_mailhog_1' container that's running? It's actually our mailserver we can use for development. When you sign up for an account from the signup page, the email is sent to this service in development instead of an actual email address. The output tells us it's available at port 8025. Let's visit it in our browser:
+The last column of the output you should see is 'name'. reuserat_django_1 & reuserat_postgres_1 make sense. What's this 'reuserat_mailhog_1' container that's running? It's actually our mailserver we can use for development. When you sign up for an account from the signup page, the email is sent to this service in development instead of an actual email address. The output tells us it's available at port 8025. Let's visit it in our browser:
 
 >localhost:8025
 
@@ -138,13 +138,13 @@ Pretty neat!
 
 
 **Jumping Inside Containers**
-Let's take a look at the 'jmatcher_django_1' container. It's running on an Image called 'jmatcher_django' (2nd column). How do we know what that images machine state actually looks like? Well, our old friend the Dockerfile that was used to build it is in 'compose/django/Dockerfile-dev'. If you open it up, you'll see the exact commands we used to create the state.
+Let's take a look at the 'reuserat_django_1' container. It's running on an Image called 'reuserat_django' (2nd column). How do we know what that images machine state actually looks like? Well, our old friend the Dockerfile that was used to build it is in 'compose/django/Dockerfile-dev'. If you open it up, you'll see the exact commands we used to create the state.
 
 I mentioned containers are kind of like Virtual Machines. Let's jump inside our container and see what it looks like.
 
 Run:
 
->docker exec -it jmatcher_django_1 /bin/bash
+>docker exec -it reuserat_django_1 /bin/bash
 
 -it: attach our terminal to the container (I think?)
 -/bin/bash: the command we run in the container
