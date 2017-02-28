@@ -21,7 +21,7 @@ And start your server with:
 
 
 
-Quick installation for testing:
+### Quick installation for development testing:
 
 'Open up the 'compose/django/dockerfile-dev' file.
 
