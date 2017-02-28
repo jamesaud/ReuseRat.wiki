@@ -39,6 +39,7 @@ docker-compose -f dev.yml up --build django
 
 This will run the server, but first will rebuild the django app to include the new dependencies.
 
+When you are finished testing, delete the RUN command and put the requirement in requirements.txt
 
 Protip: Install directly to the container first before adding it to Dockerfile-dev.
 
