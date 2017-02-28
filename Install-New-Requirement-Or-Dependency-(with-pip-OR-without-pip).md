@@ -9,7 +9,7 @@ Protip: install directly to your docker container before adding to requirements.
 
 ### If it is a different linux package, add it to "compose/django/Dockerfile-dev". Then, rebuild with 
 
->docker-compose -f dev.yml build 
+>docker-compose -f dev.yml build --no-cache
 
 Remove your old containers with:
 
