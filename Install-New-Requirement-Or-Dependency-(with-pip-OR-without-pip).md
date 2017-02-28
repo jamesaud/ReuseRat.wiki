@@ -33,7 +33,7 @@ On the line before "WORKDIR /app", add your command you would like to install, f
 
 Always pre-append your command with 'RUN'.
 
-Now, in the jmatcher folder, in your terminal run:
+Now, in the project folder, in your terminal run:
 
 docker-compose -f dev.yml up --build django
 
