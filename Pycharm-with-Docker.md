@@ -5,6 +5,7 @@ In the 'docs/pycharm/images' folder, you'll find detailed instructions on how to
 However, one extra step is needed. Pycharm has a bug where it won't recognize native docker for Mac, so we have to set up a 'fake' tcp address for Docker. We'll use a tool called 'socat' to do this.
 
 > brew install socat
+
 > socat -d -d TCP-L:8099,fork UNIX:/var/run/docker.sock
 
 Look at '1.png'. The 'API_URL' will be what we assigned the docker daemon using Socat, 'tcp://localhost:8099'.
