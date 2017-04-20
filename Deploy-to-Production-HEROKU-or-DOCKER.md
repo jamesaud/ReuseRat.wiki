@@ -38,4 +38,10 @@ Refer to: https://devcenter.heroku.com/articles/using-multiple-buildpacks-for-an
 
 Currently we are using 2 buildpacks: 1 for Python, 1 for our PDF package depency 
 
+### Point our Shopify Webhooks to the correct url
 
+https://sell-stuff-get-paid.myshopify.com/admin/settings/notifications
+
+Please set the webhooks accordingly. As of April 20th, 2017 we need to set:
+
+>product/create, product/update, product/delete, order/payment
