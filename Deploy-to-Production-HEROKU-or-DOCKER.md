@@ -45,3 +45,9 @@ https://sell-stuff-get-paid.myshopify.com/admin/settings/notifications
 Please set the webhooks accordingly. As of April 20th, 2017 we need to set:
 
 >product/create, product/update, product/delete, order/payment
+
+Set the url like this via the "Online Store > Notifications" tab
+
+> https://sell.reuserat.com/
+
+The trailing slash IS IMPORTANT. Do not forget it.
