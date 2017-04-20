@@ -48,6 +48,6 @@ Please set the webhooks accordingly. As of April 20th, 2017 we need to set:
 
 Set the url like this via the "Online Store > Notifications" tab
 
-> https://sell.reuserat.com/
+> https://sell.reuserat.com/shopify/
 
 The trailing slash IS IMPORTANT. Do not forget it.
