@@ -18,7 +18,7 @@ Use our usual username and password.
 
 > git push heroku master
 
-Getting an error that Heroku not a remote? 
+Getting an error that Heroku is not a git remote? 
 
 > heroku git:remote -a name_of_app
 
