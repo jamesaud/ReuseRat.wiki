@@ -25,3 +25,11 @@ Getting an error that Heroku is not a git remote?
 You can find "name_of_app" on heroku.com via the dashboard. Then rerun the git commands above.
 
 Heroku should now auto deploy if there are no errors. 
+
+### Heroku buildpacks & machine dependencies
+
+Unlike our docker deployments, if we have non-python dependencies (such as an Ubuntu package), we cannot install it to the machine automatically via a Dockerfile. Heroku's solution to this is buildpacks.
+
+Refer to: https://devcenter.heroku.com/articles/using-multiple-buildpacks-for-an-app
+
+Currently we are using 2 buildpacks: 1 for Python, 1 for our PDF package depency 
