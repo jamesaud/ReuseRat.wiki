@@ -46,8 +46,10 @@ Please set the webhooks accordingly. As of April 20th, 2017 we need to set:
 
 >product/create, product/update, product/delete, order/payment
 
-Set the url like this via the "Online Store > Notifications" tab
+Set the url endpoint like this via the "Online Store > Notifications" tab
 
 > https://sell.reuserat.com/shopify/
 
 The trailing slash IS IMPORTANT. Do not forget it.
+
+NOTE: We can automatically set these endpoints via shopify API. It would be wise to implement an automated webhook creation
