@@ -1,0 +1,4 @@
+- Locally in your .env file
+- TravisCI
+- Heroku
+- AWS Lambda
